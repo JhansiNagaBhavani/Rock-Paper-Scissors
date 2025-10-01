@@ -1,0 +1,41 @@
+body {
+      font-family: Arial, sans-serif;
+    
+      color:blue;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+    h1 {
+      color:firebrick;
+    }
+    .choices {
+      margin: 20px 0;
+    }
+    button {
+      background: #eb57ff;
+      color: rgb(115, 10, 10);
+      font-size: 18px;
+      border: none;
+      padding: 10px 20px;
+      margin: 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+    button:hover {
+      transform: scale(1.1);
+    }
+    .result {
+      margin-top: 20px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+    .score {
+      margin-top: 15px;
+      font-size: 18px;
+    }
